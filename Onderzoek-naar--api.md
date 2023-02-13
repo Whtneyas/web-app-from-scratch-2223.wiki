@@ -1,1 +1,6 @@
-dnkadn
+### API - Web Design Quotes 
+ 
+
+###  Bronnen gebruikt
+* [Working with JSON](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Objects/JSON)
+
