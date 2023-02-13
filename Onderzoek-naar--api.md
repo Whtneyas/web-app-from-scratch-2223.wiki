@@ -3,7 +3,7 @@
 ### Hoe fetch je een api? 
 
 
-**Notities van Joost - Promise-> Async**
+### Notities van Joost - Promise-> Async
 
  Fetch methode maakt gebruikt van promises.
 
@@ -74,8 +74,17 @@ Wordt uitgevoerd als het geladen is . Bijvoorbeeld als je een click handle hebt 
 Als je steeds meer request eraan koppelen. New request kun altijd in de .then methode doen
 
 
-
 ***
+
+### CHAINING API - NERD SESSIE 
+promise.all 
+new promise maken 
+
+map en for each 
+map:maakt een nieuwe array aan 
+
+ 
+
 
 ###  Bronnen gebruikt
 * [Working with JSON](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Objects/JSON)
