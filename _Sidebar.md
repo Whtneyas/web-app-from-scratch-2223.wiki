@@ -4,5 +4,6 @@
 **WEEK 2**
 
 * [Concept](https://github.com/Whtneyas/web-app-from-scratch-2223/wiki/Week-2)
-*
+* Wireflow 
+* Breakdown schetsen
 
