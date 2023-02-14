@@ -6,5 +6,10 @@
 
 <img width="745" alt="image" src="https://user-images.githubusercontent.com/90154152/218711345-b0c71ead-68a5-4725-80aa-6f687eaa1a0c.png">
 
+* **Knoppen naar links en rechts**
+
+![image](https://user-images.githubusercontent.com/90154152/218712357-0cf7ff8b-e0aa-4a89-adb0-9fd152557d7d.png)
+
+
 
 
