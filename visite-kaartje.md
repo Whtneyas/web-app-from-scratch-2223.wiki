@@ -1,27 +1,53 @@
-# Visitekaartje 
- In de ze week hebben wij een visitekaartje gemaakt met html,css, js. 
 
-## Wat is de Opdracht 
 
-De opdracht is om een visite kaartje t5e gaan ontwerpen in HTML , CSS en JS 
+## What is the project? 
+
+In this project we are asked to make a visitcard or a business card.
 
 ### User Story 
+As a potential intern company. I will like to have a first impression of a student online , so that I can make a decision whether to invite the student for an interview 
 
-Als potentieel stagebedrijf, wil ik online een leuke eerste indruk van een student krijgen, zodat ik een inschatting kan maken of ik de student ga uitnodigen voor een sollicitatiegesprek.
+***
+### Ideas 
+ To come up with a complete idea. I began  with making rough sketches of my idea in different layouts and storylines. 
 
-### Ideeen 
-Om tot een concrete idee te komen ben ik begoinnen met het schetsen van ideeen in verschillende layout. 
+* **Buttons**
 
+For this idea i decided to make 4 different buttons with a description of the button so that the user can just click on it.
 
-<img src="https://user-images.githubusercontent.com/90154152/218326047-c2fc61ed-d6f3-45b0-9da7-f8af1671794d.png" width="250" />
 <img src= "https://user-images.githubusercontent.com/90154152/218326059-e82d3ba0-9140-4025-a562-d7fb65e16020.png" width="250"/>
-<img src= "https://user-images.githubusercontent.com/90154152/218326076-f07ba612-83c8-4418-8a82-2fec8a590ef0.png" width="250"/>
-<img src= "https://user-images.githubusercontent.com/90154152/218326076-f07ba612-83c8-4418-8a82-2fec8a590ef0.png"width="250"/>
-<img src= "https://user-images.githubusercontent.com/90154152/218326089-05ae8552-0cb2-4f6c-91ab-50b6887668ef.png"width="250"/>
-<img src= "https://user-images.githubusercontent.com/90154152/218326135-5758f267-cd14-44ac-9f26-f8357662855e.png"width="250"/>
-<img src= "https://user-images.githubusercontent.com/90154152/218326165-6b0e4223-5369-4a28-a016-3d2ac9846b74.png"width="250"/>
 
-## Moeite
+
+ * **Navigating through home button and more details button**
+
+  On the homepage the user can see onnly the picture of me and my contact and if the user want to know more about me then the user can navigate through 
+  the top right button on the page and be directed to the next page showing my skills and projects I have worked on.
+
+
+<img src= "https://user-images.githubusercontent.com/90154152/218326076-f07ba612-83c8-4418-8a82-2fec8a590ef0.png" width="250"/>
+
+
+* Navigating through radio button/progressive bar 🔘 
+
+For this idea I wanted the user to navigate through a progressive bar. So when the user comes on the page the user can see all my information my scrolling to the end. By preventing this which can be a lot of the user. I decided to create a navigation bar which the user can click or tap on when wanting to show only specific information for example my skills or hobbies. So basically that was the idea. 
+
+<img width="250" alt="image" src="https://user-images.githubusercontent.com/90154152/219961278-c347a6c2-9b27-46cf-b3b7-7a9eee10cd74.png">
+
+
+** * Automatic number save  and making appointment**
+
+ This idea was inspired by one of the examples I saw on the internet. This idea is to be able to automatically save the telephone number by pressing or clicking on the button with "opslaan in telefoon"" meaning "save in telephone" and with the making of the appointments .By clicking on the button with "afspraak maken" you get to book an appointment with me by choosing the available dates and time. 
+
+<img width="250" alt="image" src="https://user-images.githubusercontent.com/90154152/219961657-da4218e8-fb9c-499e-aa36-fdb9c015f427.png">
+
+* **Flip card**
+
+In the real world when someone give you his or her business card, on the front, yoou sometimes see a logo with the name and contact and on the back, more information information about the card. I want to implement this theory in my online visit card. So for this idea, I would like for my visit card to be able to to flip when the user click or hover on it. 
+
+
+<img width="293" alt="image" src="https://user-images.githubusercontent.com/90154152/219965082-edbab337-5bc4-44e7-a05b-b2841b8022aa.png">
+
+## Difficulties 
 ** *   Responsiveness **
 
  Ik had moeite met het responsive maken van het visitekaartje omdat ik te veel margins gebruikte maar me de hulp van Sanne heb ik het responsive kunnen 
