@@ -1,21 +1,17 @@
-## Wat is de opdracht? 
- In de komende weken  gaan we een Client side single page web app bouwen. Gebaseerd op een data uit een api van een user story. De web app moet opbouwd in HTML , CSS en JS
+## What is the project? 
+
+In the coming weeks I am going to build a client side single web page. Based on data from an API of a user story. This web page has to be built in HTML, CSS and JS 
 
 
 ***
 
 ### User story 
-Als student digital design, wil ik inspirerende web design quotes kunnen bekijken, zodat ik weer een beetje energie krijg wanneer ik het even niet meer zie zitten met al die hard-core deadlines die op me afkomen.
 
-### Inspiraties
-  * Background aanpassen 
+ As a Christian I would like to get closer to God. When I am lost in thoughts and don't know  who to go and what measure I  should take. I would like to read a chapter in the bible to motivate me and find my way.
 
-   Bij deze website kun je de achtergrond van de quotes aanpassen dat wil ik toepassen in mijn concept.
-
-  <img width="758" alt="image" src="https://user-images.githubusercontent.com/90154152/218466053-c97b9d83-f225-486a-b250- 
-  60ea6cd436f6.<img width="758" alt="image" src="https://user-images.githubusercontent.com/90154152/218466053-c97b9d83-f225-486a- 
-  b250-60ea6cd436f6.png">png">
-
+### Inspiration 
+  
+ I found inspirations on the internet that will help me to be able to design this book or chapter in the bible. I found a couple of images that is going to inspire me through  my design process . 
 
 
 
