@@ -1,15 +1,17 @@
-### Week 1 
+### Introduction Week
 
 * [ Visit card](https://github.com/Whtneyas/web-app-from-scratch-2223/wiki/visite-kaartje)
 
 ***
-###  Week 2
+
+###  Week 1
 
 * [Project](https://github.com/Whtneyas/web-app-from-scratch-2223/wiki/Week-2)
 * [Wireflow](https://github.com/Whtneyas/web-app-from-scratch-2223/wiki/Wireflow)
 * [Breakdown schetsen](https://github.com/Whtneyas/web-app-from-scratch-2223/wiki/Breakdown-Schetsen-%E2%9C%8F%EF%B8%8F)
+* [Design ](https://github.com/Whtneyas/web-app-from-scratch-2223/wiki/Design-%F0%9F%8E%A8)
 
-* [Onderzoek naar api ](https://github.com/Whtneyas/web-app-from-scratch-2223/wiki/Onderzoek-naar--api)
+* [Research on api ](https://github.com/Whtneyas/web-app-from-scratch-2223/wiki/Onderzoek-naar--api)
 
 
 ***
