@@ -48,40 +48,56 @@ In the real world when someone give you his or her business card, on the front, 
 <img width="293" alt="image" src="https://user-images.githubusercontent.com/90154152/219965082-edbab337-5bc4-44e7-a05b-b2841b8022aa.png">
 
 ## Difficulties 
-** *   Responsiveness **
+* **Responsiveness**
 
- Ik had moeite met het responsive maken van het visitekaartje omdat ik te veel margins gebruikte maar me de hulp van Sanne heb ik het responsive kunnen 
-  krijgen. Ik heb voor de layout en positioneren van content heb ik gebruikt gemaakt van grid en flexbox. 
+ I had difficulties in making the website responsive. I used too many margins in positioning my elements which was the maid reason why my website wasn't reponsive even by using media queries. But with the help of Sanne I could get a beter understanding on how to responsive website are made. I used grid and flexbox for the positioning of elements which helped my website to be responsive without any fault. 
 
-##  Data ophalen uit een Api 
+
+##  Retrieving data from API
+
+ I tried to watch tutorials on how to retrieve data from an API , but  I keep on seeing different ways of retrieving data from an API which made it more confusing and difficult for me . But during the lecture of Joost I could get a better understanding of how data is retrieved and the different ways of retrieving data. Joost took time to explain different java script methods during the lecture so that we don't get confused when we come across such methods while reading a code form a source . I made sketch notes during the lectures and this is what I jotted now 
      
-    Ik probeerde een paar tutorial te kijken hoe je data op kan halen uit een api , maar ik kreeg verschillende manieren om dat te doen.Het was voor mij nog steeds niet duidelijk hoe het werkt. Door de les van Joost , kreeg ik een beter verstand van hoe alles een beetje werkt. Ik heb ook aantekening gemaakt tijdens de les. Hij liet zien hoe data uit api wordt opgehaald. Hij heeft ook een aantal js methoden uitgelegd. 
 
 <img src = "https://user-images.githubusercontent.com/90154152/218330576-0c92d1f0-f75f-4b84-9256-736f8792e255.png" width = "300"/>
 
 
 
-### Leerdoelen
+### My studies
  
-* Grid en flexbox geleerd
-* Het opahlen van dat uit een api 
-* Gradients
-* Structuren van html elementen 
+* Got a better grisp of how grid and flexbox work. 
+* Learnt how to fetch data from api using different methods
+* Gradients 
+* Structuring elements in html.
 
 
-## Resultaat 
-### Op desktop
+## Results 
+
+ At the end of the project I can say to myself that I am proud of what I have been able to make in html, css and js 
+
+### On desktop
+
+This how it looks on a desktop.
+
+Front side 
+
 <img width="830" alt="image" src="https://user-images.githubusercontent.com/90154152/218329942-416351ae-2b3e-4e9c-b6a0-d925b7d0adf2.png">
+
+
+Back side 
 
 ![image](https://user-images.githubusercontent.com/90154152/218329994-34cfc514-5999-48b2-97df-aa105931ac84.png)
 
 
-### Op mobiele
+### Op mobile
+
+This is how it look on a mobile 
+
 <img width="261" alt="image" src="https://user-images.githubusercontent.com/90154152/218330106-e3a0e7bc-1378-4f46-bbdd-a5903a496e6a.png">
 
 
 
-### Bronnen gebruikt 
+### Resources used.
+
 * [Eerste Hulp bij het gebruik van API's](https://cmda-minor-web.github.io/kickoff-2021/eerste-hulp-bij-het-gebruik-van-apis.pdf)
 * [Documentatie tribe api](https://whois.fdnd.nl/docs)
 * [Haal data op uit API](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Client-side_web_APIs/Fetching_data)
