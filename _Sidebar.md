@@ -1,6 +1,6 @@
 ### Week 1 
 
-* [ Visitekaartje](https://github.com/Whtneyas/web-app-from-scratch-2223/wiki/visite-kaartje)
+* [ Visit card](https://github.com/Whtneyas/web-app-from-scratch-2223/wiki/visite-kaartje)
 
 ***
 ###  Week 2
