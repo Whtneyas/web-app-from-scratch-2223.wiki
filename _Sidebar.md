@@ -23,6 +23,8 @@
 
 WEEKLY NERD 
 
+[Deanna Bosschert](https://github.com/Whtneyas/web-app-from-scratch-2223/wiki/weekly-nerd)
+
 
 
 
