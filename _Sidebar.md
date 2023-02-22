@@ -21,5 +21,9 @@
 * [Hash router ](https://github.com/Whtneyas/web-app-from-scratch-2223/wiki/hash-router)
 
 
+WEEKLY NERD 
+
+
+
 
 
