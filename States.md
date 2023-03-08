@@ -1,5 +1,5 @@
 
-## Loading state 
+## Loading state
 
  The loading states begins when the user opens the app. The user then sees a button which that says loading. 
 
@@ -14,11 +14,11 @@
 <img width="443" alt="image" src="https://user-images.githubusercontent.com/90154152/223747419-1701edcf-ddb4-4bca-acab-0eb3ec7300dc.png">
 
 
-The startloading() and stoploading() function are then been imported into the api file. 
+The startloading()  and  stoploading() function are then been imported into the api file. 
 
 
 
-### Error state 
+## Error state 🔴 
 
 I was thinking of a way to add an error state to my app since my filter function didn't work. My motive was to implement the error in the filter so when the user filter for a chapter or verse that is not available then it gives a error message telling the user that the chapter or verse isn't available 
 
@@ -29,9 +29,10 @@ I thought of another idea of adding an error state to my application. So, the id
 
 
 
-The code
+## The code 🔢 
 
-I created a p element susing the createElement method and appended it to and with the classList method i added a class to it to be able to style the element in my style.css file. I could have styled it in js file but i think styling it in the style.js file makes it more organised. 
+I created a p element susing the createElement method and appended it to and with the classList method i added a class to it to be able to style the element in my style.css file. I could have styled it in js file but i think styling it in the style.js file makes it more organised. I set the text of the p element using the the text property and inserted the error message element after the button element using the parentNode.parentNode.insertBefore method. 
+
 
 <img width="512" alt="image" src="https://user-images.githubusercontent.com/90154152/223750064-6170821d-35be-49ad-8152-f6611e30b554.png">
 
