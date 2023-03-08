@@ -27,12 +27,17 @@
 
 ### WEEK 4 
 [Filter](https://github.com/Whtneyas/web-app-from-scratch-2223/wiki/Filter)
+[Design review](https://github.com/Whtneyas/web-app-from-scratch-2223/wiki/Design-Reviews)
 
 
 
 WEEKLY NERD 
 
 [Deanna Bosschert](https://github.com/Whtneyas/web-app-from-scratch-2223/wiki/weekly-nerd)
+
+
+
+
 
 
 
