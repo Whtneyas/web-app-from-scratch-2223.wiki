@@ -4,21 +4,28 @@
 
 ***
 
-###  Week 1
+###  Week 2
 
 * [Project](https://github.com/Whtneyas/web-app-from-scratch-2223/wiki/Week-2)
 * [Wireflow](https://github.com/Whtneyas/web-app-from-scratch-2223/wiki/Wireflow)
 * [Breakdown schetsen](https://github.com/Whtneyas/web-app-from-scratch-2223/wiki/Breakdown-Schetsen-%E2%9C%8F%EF%B8%8F)
 * [Design ](https://github.com/Whtneyas/web-app-from-scratch-2223/wiki/Design-%F0%9F%8E%A8)
 
-* [Research on api ](https://github.com/Whtneyas/web-app-from-scratch-2223/wiki/Onderzoek-naar--api)
+* [Using the romans api ttps://github.com/Whtneyas/web-app-from-scratch-2223/wiki/Onderzoek-naar--api)
 
 
 ***
 
-### WEEK 2 
+### WEEK 3
 
 * [Hash router ](https://github.com/Whtneyas/web-app-from-scratch-2223/wiki/hash-router)
+
+
+
+### WEEK 4 
+
+* [Hash router ](https://github.com/Whtneyas/web-app-from-scratch-2223/wiki/hash-router)
+
 
 
 WEEKLY NERD 
