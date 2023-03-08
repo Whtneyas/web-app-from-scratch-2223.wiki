@@ -1,3 +1,23 @@
+
+
+
+### How did i implement it in my code?
+The  code defines  a function called onRouteChanged that handles changes to the URL hash (the part of the URL after the # symbol). It also imports a function called insertTemplate from a module located at "./views/template.js".
+
+When onRouteChanged is called, it first logs the string "window.location.hash" to the console. This is just a debugging statement and doesn't affect the functionality of the function.
+
+Next, it gets the current URL hash using window.location.hash, and selects the element with the ID "router-view" using document.getElementById. If this element doesn't exist, the function throws a ReferenceError.
+
+Then, the function uses a switch statement to determine what to do based on the value of the URL hash. If the hash is "#Home", the function redirects to the "index.html" page. If the hash is "#About", the function calls the insertTemplate function with the argument "about", waits for it to return a promise with the HTML content of the template, and sets the innerHTML property of the "router-view" element to the template's HTML. If the hash is anything else, the function sets the innerHTML property of the "router-view" element to a 404 error message.
+
+Finally, the function exports itself using export default, which makes it available for other modules to import and use.
+
+<img width="347" alt="image" src="https://user-images.githubusercontent.com/90154152/223736032-9b7392ad-b621-4c82-9f53-a90bab7d7333.png">
+
+
+
+### Notes i made on hash routing:pen:
+
 ###  What is a Hash router 
 
 The hash part of a url points to a spe3cific resource in the webpage. It is a router that does   not rely pn the History Api , but rather on the hash URL of your website. 
@@ -48,11 +68,5 @@ Example :html
 
          window.addEventListener("hashchange", onRouteChanged);
 
-
-### How did implement it in my code?
-
- In the beginning I didn't have any navigation link to be able to implement this has routing so I created a homepage link and an about page which directs you to the home and about page. 
-
-<img width="502" alt="image" src="https://user-images.githubusercontent.com/90154152/222977651-d7e705b2-ec69-4c9a-8fab-ca9442e309d1.png">
 
 
