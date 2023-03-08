@@ -14,6 +14,7 @@
 * [Using the romans api](https://github.com/Whtneyas/web-app-from-scratch-2223/wiki/Onderzoek-naar--api)
 
 
+
 ***
 
 ### WEEK 3
@@ -22,10 +23,12 @@
 
 
 
+
 ### WEEK 4 
 
 * [Hash router ](https://github.com/Whtneyas/web-app-from-scratch-2223/wiki/hash-router)
 
+* [States](https://github.com/Whtneyas/web-app-from-scratch-2223/wiki/States)
 
 
 WEEKLY NERD 
