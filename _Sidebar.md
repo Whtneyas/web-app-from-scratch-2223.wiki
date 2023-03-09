@@ -11,7 +11,7 @@
 * [Breakdown schetsen](https://github.com/Whtneyas/web-app-from-scratch-2223/wiki/Breakdown-Schetsen-%E2%9C%8F%EF%B8%8F)
 * [Design ](https://github.com/Whtneyas/web-app-from-scratch-2223/wiki/Design-%F0%9F%8E%A8)
 
-* [Using the romans api](https://github.com/Whtneyas/web-app-from-scratch-2223/wiki/Onderzoek-naar--api)
+* [Using the romans api](https://github.com/Whtneyas/web-app-from-scratch-2223/wiki/API)
 
 
 
