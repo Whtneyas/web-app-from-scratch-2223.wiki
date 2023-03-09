@@ -1,9 +1,37 @@
+
+
 ### API - Web Design Quotes 
 
-### Hoe fetch je een api? 
+Since the tribe api wasn't working like expected. I decided to look for an api of my interest. I found an a bible api . I didn't want use the whole bible api because that was a lot of data so i decided to choose a book in the Bible and that is the book of romans. 
+
+This is the api : https://bible-api.com/romans%201,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16
+
+### The code 
+The fetchBiblequotes uses the fetch api tot retrieve a list of BIble verses from the api. If the request is successful, the function saves the fetched quotes to an array called bibleQuotes, selects the first verse from the array, displays it using the displayBibleQuote function, and updates the index to the next verse in the array.If the request is not successful, an error is thrown and the displayErrorMessage function is called.If the request is not successful, an error is thrown and the displayErrorMessage function is called.
+
+The code also selects a button element from the HTML document and adds a click event listener to it. When the button is clicked, the code checks if there are any quotes already in the bibleQuotes array. If there are, the next verse in the array is displayed and the index is updated. If there are no quotes in the array, the fetchBibleQuotes function is called to fetch new quotes from the API.
 
 
-### Notities van Joost - Promise-> Async
+
+<img width="381" alt="image" src="https://user-images.githubusercontent.com/90154152/223978165-e3589fd9-e301-48f8-8364-8657a3ce34d5.png">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+### NOTES I MADE FOR MYSELF 
+ - Promise-> Async
 
  Fetch methode maakt gebruikt van promises.
 
@@ -16,7 +44,6 @@
 
 ***
 
-
 **States van promise**
 
 * pending
@@ -25,7 +52,6 @@
 
 
 ***
-
 
 **.THEN .CATCH**
 
